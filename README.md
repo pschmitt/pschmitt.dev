@@ -1,3 +1,5 @@
+[![circus](https://build.brkn.lol/badge/pschmitt-dev.svg)](https://build.brkn.lol/badge/pschmitt-dev)
+
 [pschmitt.dev](https://pschmitt.dev)
 
 ## Updating the favicon
